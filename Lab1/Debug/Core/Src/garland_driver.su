@@ -1,0 +1,9 @@
+../Core/Src/garland_driver.c:15:6:Garland_Init	24	static
+../Core/Src/garland_driver.c:46:6:Garland_SetMode	16	static
+../Core/Src/garland_driver.c:53:9:Garland_GetMode	16	static
+../Core/Src/garland_driver.c:58:6:Garland_Update	24	static
+../Core/Src/garland_driver.c:67:6:Garland_Mode_Reset	8	static
+../Core/Src/garland_driver.c:73:6:Garland_Mode0_Update	16	static
+../Core/Src/garland_driver.c:83:6:Garland_Mode1_Update	16	static
+../Core/Src/garland_driver.c:93:6:Garland_Mode2_Update	16	static
+../Core/Src/garland_driver.c:103:6:Garland_Mode3_Update	16	static

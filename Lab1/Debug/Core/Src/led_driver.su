@@ -1,0 +1,4 @@
+../Core/Src/led_driver.c:11:6:LED_SetState	16	static
+../Core/Src/led_driver.c:16:6:LED_Off	16	static
+../Core/Src/led_driver.c:21:6:LED_On	16	static
+../Core/Src/led_driver.c:26:6:LED_Toggle	16	static
