@@ -1,0 +1,5 @@
+../Core/Src/led_driver.c:12:6:LED_Init	16	static
+../Core/Src/led_driver.c:16:6:LED_SetBrightness	16	static
+../Core/Src/led_driver.c:36:6:LED_On	16	static
+../Core/Src/led_driver.c:40:6:LED_Off	16	static
+../Core/Src/led_driver.c:56:6:LED_OffAll	8	static
