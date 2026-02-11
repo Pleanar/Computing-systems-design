@@ -1,0 +1,3 @@
+../Core/Src/keyboard_manager.c:16:6:KeyboardManager_Init	24	static
+../Core/Src/keyboard_manager.c:74:25:KeyboardManager_GetState	4	static
+../Core/Src/keyboard_manager.c:78:6:KeyboardManager_Process	48	static

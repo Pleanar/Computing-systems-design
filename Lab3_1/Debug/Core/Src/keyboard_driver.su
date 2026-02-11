@@ -1,0 +1,6 @@
+../Core/Src/keyboard_driver.c:13:6:Keyboard_Init	40	static
+../Core/Src/keyboard_driver.c:28:19:Keyboard_SelectRow	40	static
+../Core/Src/keyboard_driver.c:35:19:Keyboard_ReadRow	40	static
+../Core/Src/keyboard_driver.c:41:6:Keyboard_MapRow	16	static
+../Core/Src/keyboard_driver.c:68:6:Keyboard_Step	8	static
+../Core/Src/keyboard_driver.c:81:9:Keyboard_GetActiveKey	24	static
